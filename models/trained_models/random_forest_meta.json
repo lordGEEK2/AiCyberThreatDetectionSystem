@@ -1,0 +1,7 @@
+{
+  "training_time": 0.32832,
+  "n_samples": 160,
+  "n_features": 53,
+  "cv_f1_mean": 0.0,
+  "timestamp": "2026-02-08T17:13:11.414026"
+}
